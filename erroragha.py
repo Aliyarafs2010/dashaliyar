@@ -29,3 +29,8 @@ x = 10
 
 if not type(x) is float:
 	raise TypeError("just float is ok!!!")
+
+
+
+
+print("hello artin shoul")
